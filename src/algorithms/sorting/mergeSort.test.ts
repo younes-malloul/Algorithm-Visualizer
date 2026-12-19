@@ -1,0 +1,15 @@
+import { describe, expect, it } from 'vitest'
+import { mergeSort } from './mergeSort.ts'
+import { runSort, sortingCases } from './testUtils.ts'
+
+describe('Merge Sort', () => {
+  it.each(sortingCases().map((input) => ({ input })))('sorts $input', ({ input }) => {
+    expect(runSort(mergeSort, input)).toEqual([...input].sort((a, b) => a - b))
+  })
+
+  it('produces steps for an unsorted array', () => {
+    const steps = [...mergeSort.sort([5, 2, 9, 1, 7, 3])]
+    expect(steps.length).toBeGreaterThan(0)
+    expect(steps[steps.length - 1].type).toBe('markSorted')
+  })
+})

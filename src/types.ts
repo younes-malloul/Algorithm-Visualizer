@@ -1,4 +1,4 @@
-export type BarState = 'normal' | 'comparing' | 'sorted'
+export type BarState = 'normal' | 'comparing' | 'sorted' | 'pivot' | 'visited'
 
 export interface Bar {
   value: number
