@@ -4,6 +4,8 @@ const STATE_CLASSES: Record<BarState, string> = {
   normal: 'bg-sky-500',
   comparing: 'bg-amber-400',
   sorted: 'bg-emerald-500',
+  pivot: 'bg-violet-500',
+  visited: 'bg-indigo-400',
 }
 
 /**
